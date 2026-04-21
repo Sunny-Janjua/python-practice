@@ -6,3 +6,10 @@ print("hello code with sunny")
 print("hello code with sunny")
 print("hello code with sunny")
 print("hello code with sunny")
+
+print("hello code with sunny")
+number = 10
+print("hello code with sunny")
+print("hello code with sunny")
+print("hello code with sunny")
+print("hello code with sunny")
